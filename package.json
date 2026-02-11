@@ -1,0 +1,47 @@
+{
+    "name": "vuetify-project",
+    "private": true,
+    "type": "module",
+    "version": "0.0.0",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "lint": "eslint . --fix",
+        "test": "vitest",
+        "coverage": "vitest run --coverage"
+    },
+    "dependencies": {
+        "@mdi/font": "7.4.47",
+        "@vueuse/core": "^14.1.0",
+        "anywhere": "^1.6.0",
+        "axios": "^1.13.2",
+        "element-plus": "^2.12.0",
+        "roboto-fontface": "^0.10.0",
+        "vconsole": "^3.15.1",
+        "vue": "^3.5.18",
+        "vuetify": "^3.11.3"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.33.0",
+        "@vitejs/plugin-vue": "^5.2.4",
+        "eslint": "^9.33.0",
+        "eslint-plugin-import": "^2.32.0",
+        "eslint-plugin-n": "^16.6.2",
+        "eslint-plugin-node": "^11.1.0",
+        "eslint-plugin-promise": "^6.6.0",
+        "eslint-plugin-vue": "^9.33.0",
+        "pinia": "^2.3.1",
+        "sass": "1.77.8",
+        "sass-embedded": "^1.90.0",
+        "unplugin-auto-import": "^0.17.8",
+        "unplugin-fonts": "^1.4.0",
+        "unplugin-vue-components": "^0.27.5",
+        "unplugin-vue-router": "^0.10.9",
+        "vite": "^7.2.7",
+        "vite-plugin-vue-layouts": "^0.11.0",
+        "vite-plugin-vuetify": "^2.1.2",
+        "vitest": "^4.0.18",
+        "vue-router": "^4.5.1"
+    }
+}
